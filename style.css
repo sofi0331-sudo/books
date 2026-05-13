@@ -1,0 +1,203 @@
+/* --- ПЛАВНАЯ ПРОКРУТКА --- */
+html {
+    scroll-behavior: smooth;
+}
+
+/* --- ОБЩИЕ НАСТРОЙКИ --- */
+body {
+    font-family: 'Georgia', serif;
+    background-color: #fdf5e6; 
+    color: #4b3621;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* --- ШАПКА --- */
+header {
+    background-color: #f5deb3;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 2px solid #d2b48c;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.8rem;
+    letter-spacing: 4px;
+    color: #5d4037;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #8b4513;
+    text-decoration: none;
+    font-size: 0.9rem;
+    border: 1px solid #d2b48c;
+    padding: 5px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    background-color: #d2b48c;
+    color: #fff;
+}
+
+/* --- ГЛАВНАЯ СТРАНИЦА --- */
+.hero-section {
+    text-align: center;
+    padding: 50px 0;
+    background-color: #efe0c9;
+}
+
+.catalog-btn {
+    display: inline-block;
+    padding: 18px 45px;
+    background-color: #8b4513;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    border-radius: 40px;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.catalog-btn:hover {
+    background-color: #a0522d;
+    transform: translateY(-3px);
+}
+
+/* --- НАВИГАЦИЯ --- */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #efe0c9;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5d4037;
+    margin: 5px 15px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    color: #a0522d;
+    text-decoration: underline;
+}
+
+/* --- СЕТКА И КАРТОЧКИ --- */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.section-title {
+    text-align: center;
+    color: #8b4513;
+    margin: 60px 0 40px;
+    font-size: 2.2rem;
+    border-bottom: 1px solid #d2b48c;
+    padding-bottom: 10px;
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    justify-items: center;
+}
+
+.single-book {
+    display: flex;
+    justify-content: center;
+}
+
+.book-card {
+    background-color: #fffaf0;
+    border: 1px solid #e2cfb6;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 300px;
+}
+
+.book-cover {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.15);
+}
+
+.author {
+    display: block;
+    color: #a0522d;
+    font-style: italic;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.description {
+    font-size: 0.95rem;
+    text-align: left;
+    color: #5d4037;
+    border-top: 1px solid #e2cfb6;
+    padding-top: 15px;
+}
+
+.genre-section {
+    scroll-margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+/* --- ПОДВАЛ (FOOTER) --- */
+footer {
+    background-color: #f5deb3;
+    border-top: 2px solid #d2b48c;
+    padding: 50px 20px;
+    margin-top: 80px;
+    text-align: center;
+}
+
+.contacts p {
+    margin: 8px 0;
+    color: #5d4037;
+    font-size: 1.1rem;
+}
+
+/* Соцсети БЕЗ анимаций и ссылок */
+.social-links {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-icon {
+    width: 32px;
+    height: 32px;
+    /* Оставляем фильтр, чтобы иконки были в тон сайта */
+    filter: sepia(100%) saturate(300%) hue-rotate(350deg);
+    opacity: 0.7;
+    /* Отключаем возможность клика и выделения */
+    pointer-events: none; 
+}
+
+.copyright {
+    font-size: 0.9rem;
+    color: #8b4513;
+    margin-top: 30px;
+    font-style: italic;
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог Жанров — Книжный Дом</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>КАТАЛОГ</h1>
+    <a href="index.html" class="back-link">← На главную к хитам</a>
+</header>
+
+<!-- Навигация по жанрам внутри страницы -->
+<nav>
+    <a href="#detective">Детективы</a>
+    <a href="#romance">Романы</a>
+    <a href="#classic">Классика</a>
+    <a href="#fantasy">Фэнтези</a>
+    <a href="#psychology">Психология</a>
+    <a href="#horror">Хоррор</a>
+</nav>
+
+<div class="container">
+    
+    <!-- ДЕТЕКТИВЫ -->
+    <section id="detective" class="genre-section">
+        <h2 class="section-title">Детективы</h2>
+        <div class="book-grid single-book">
+            <div class="book-card">
+                <img src="агата.webp" alt="Агата Кристи" class="book-cover">
+                <h3>Убийство в Восточном экспрессе</h3>
+                <span class="author">Агата Кристи</span>
+                <p class="description">Блестящий детектив, где под подозрением оказывается каждый пассажир роскошного поезда.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- РОМАНЫ -->
+    <section id="romance" class="genre-section">
+        <h2 class="section-title">Романы</h2>
+        <div class="book-grid">
+            <div class="book-card">
+                <img src="гордость.webp" alt="Остин" class="book-cover">
+                <h3>Гордость и предубеждение</h3>
+                <span class="author">Джейн Остин</span>
+                <p class="description">История любви Элизабет Беннет и мистера Дарси, ставшая эталоном жанра.</p>
+            </div>
+            <div class="book-card">
+                <img src="довстр.webp" alt="Мойес" class="book-cover">
+                <h3>До встречи с тобой</h3>
+                <span class="author">Джоджо Мойес</span>
+                <p class="description">Трогательный и искренний роман о том, как одна встреча может изменить две жизни.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- КЛАССИКА -->
+    <section id="classic" class="genre-section">
+        <h2 class="section-title">Классика</h2>
+        <div class="book-grid">
+            <div class="book-card">
+                <img src="престнаказ.webp" alt="Достоевский" class="book-cover">
+                <h3>Преступление и наказание</h3>
+                <span class="author">Федор Достоевский</span>
+                <p class="description">Глубокое исследование совести, веры и человеческой натуры.</p>
+            </div>
+            <div class="book-card">
+                <img src="велик.webp" alt="Фицджеральд" class="book-cover">
+                <h3>Великий Гэтсби</h3>
+                <span class="author">Фрэнсис Скотт Фицджеральд</span>
+                <p class="description">История об ослепительной мечте и трагической реальности «эпохи джаза».</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФЭНТЕЗИ -->
+    <section id="fantasy" class="genre-section">
+        <h2 class="section-title">Фэнтези</h2>
+        <div class="book-grid">
+            <div class="book-card">
+                <img src="кольцо.webp" alt="Толкин" class="book-cover">
+                <h3>Братство Кольца</h3>
+                <span class="author">Дж. Р. Р. Толкин</span>
+                <p class="description">Начало великого путешествия по Средиземью, которое изменило мир литературы.</p>
+            </div>
+            <div class="book-card">
+                <img src="желание.webp" alt="Сапковский" class="book-cover">
+                <h3>Последнее желание</h3>
+                <span class="author">Анджей Сапковский</span>
+                <p class="description">Первые истории о ведьмаке Геральте, его кодексе и охоте на монстров.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПСИХОЛОГИЯ -->
+    <section id="psychology" class="genre-section">
+        <h2 class="section-title">Психология</h2>
+        <div class="book-grid">
+            <div class="book-card">
+                <img src="пофиг.webp" alt="Мэнсон" class="book-cover">
+                <h3>Тонкое искусство пофигизма</h3>
+                <span class="author">Марк Мэнсон</span>
+                <p class="description">Честный взгляд на то, как перестать гнаться за успехом и найти то, что действительно важно.</p>
+            </div>
+            <div class="book-card">
+                <img src="игры.webp"Берн" class="book-cover">
+                <h3>Игры, в которые играют люди</h3>
+                <span class="author">Эрик Берн</span>
+                <p class="description">Книга, раскрывающая истинные мотивы нашего поведения в общении с окружающими.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ХОРРОР -->
+    <section id="horror" class="genre-section">
+        <h2 class="section-title">Хоррор</h2>
+        <div class="book-grid">
+            <div class="book-card">
+                <img src="сияние.webp" alt="Кинг" class="book-cover">
+                <h3>Сияние</h3>
+                <span class="author">Стивен Кинг</span>
+                <p class="description">Пугающая история об отеле «Оверлук» и медленном погружении в безумие.</p>
+            </div>
+            <div class="book-card">
+                <img src="зов.webp" alt="Лавкрафт" class="book-cover">
+                <h3>Зов Ктулху</h3>
+                <span class="author">Говард Лавкрафт</span>
+                <p class="description">Мистические рассказы о древних богах и неописуемом ужасе из глубин вселенной.</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <div class="footer-content">
+        <div class="contacts">
+            <p>Свяжитесь с нами: <strong>+7 (999) 000-12-34</strong></p>
+            <p>Адрес: Уютный переулок, дом 5</p>
+        </div>
+        
+     <div class="social-links">
+    <!-- Просто картинки, без ссылок. Теперь кликать не на что -->
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram" class="social-icon">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968804.png" alt="Telegram" class="social-icon">
+    <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" alt="TikTok" class="social-icon">
+</div>
+        
+        <p class="copyright">&copy; 2026 Книжный Дом. Все права на уют защищены.</p>
+    </div>
+</footer>
+
+</body>
+</html>
